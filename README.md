@@ -13,7 +13,7 @@
  
  curl -I http://localhost — запрашивает только заголовки страницы с локального сервера; ответ 200 OK доказывает, что nginx работает на 80-м порту.
 
- <img width="1917" height="1197" alt="Снимок экрана 2026-12-10 221420" src="https://github.com/user-attachments/assets/f1d8b328-93c2-49cf-ac81-fc07096a052f" />
+ <img width="1881" height="407" alt="Снимок экрана 2026-12-10 224524" src="https://github.com/user-attachments/assets/4fa99be2-9545-4454-9e46-7990704959df" />
 
  grep -q "quiz.lab" /etc/hosts — тихо -q проверяет, нет ли уже слова quiz.lab в этом файле
  Файл /etc/hosts — это локальная адресная книга системы. Компьютер проверяет её до того, как идти в интернет к DNS-серверам.
